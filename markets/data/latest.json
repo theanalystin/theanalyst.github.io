@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-28T13:07:59.397809+00:00",
-  "updated_ist": "2026-11-28T18:37:59.397809+05:30",
+  "updated_utc": "2026-11-28T20:59:02.688661+00:00",
+  "updated_ist": "2026-11-29T02:29:02.688661+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -47,7 +47,7 @@
       "change": 0.5549999999999926,
       "change_pct": 0.6004219181046061,
       "currency": "INR",
-      "timestamp_utc": "2026-11-28T03:30:19+00:00"
+      "timestamp_utc": "2026-11-28T03:30:05+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -70,9 +70,9 @@
     "DOW JONES": {
       "symbol": "^DJI",
       "price": 50774.94,
-      "previous_close": 50182.9,
-      "change": 592.0400000000009,
-      "change_pct": 1.1797644217452576,
+      "previous_close": 50182.95,
+      "change": 591.9900000000052,
+      "change_pct": 1.179663610847918,
       "currency": "USD",
       "timestamp_utc": "2026-11-27T18:38:45+00:00"
     },
@@ -96,10 +96,10 @@
     },
     "Dollar index": {
       "symbol": "DX-Y.NYB",
-      "price": 104.014,
+      "price": 104.035,
       "previous_close": 104.014,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": 0.021000000000000796,
+      "change_pct": 0.020189589862903836,
       "currency": "USD",
       "timestamp_utc": "2026-11-27T21:59:59+00:00"
     }
