@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-29T02:10:42.965206+00:00",
-  "updated_ist": "2026-11-29T07:40:42.965206+05:30",
+  "updated_utc": "2026-11-29T10:32:30.421859+00:00",
+  "updated_ist": "2026-11-29T16:02:30.421859+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -34,9 +34,9 @@
     "INDIA VIX": {
       "symbol": "^INDIAVIX",
       "price": 16.545,
-      "previous_close": 16.84,
-      "change": -0.29499999999999815,
-      "change_pct": -1.7517814726840748,
+      "previous_close": 16.835,
+      "change": -0.28999999999999915,
+      "change_pct": -1.7226017226017174,
       "currency": "INR",
       "timestamp_utc": "2026-11-27T10:13:24+00:00"
     },
@@ -47,7 +47,7 @@
       "change": 0.5549999999999926,
       "change_pct": 0.6004219181046061,
       "currency": "INR",
-      "timestamp_utc": "2026-11-28T03:30:05+00:00"
+      "timestamp_utc": "2026-11-29T03:30:18+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
