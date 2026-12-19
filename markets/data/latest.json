@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-19T13:18:38.287789+00:00",
-  "updated_ist": "2026-12-19T18:48:38.287789+05:30",
+  "updated_utc": "2026-12-19T18:29:59.660156+00:00",
+  "updated_ist": "2026-12-19T23:59:59.660156+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -47,7 +47,7 @@
       "change": 0.027000000000001023,
       "change_pct": 0.029257826468581456,
       "currency": "INR",
-      "timestamp_utc": "2026-12-19T03:30:20+00:00"
+      "timestamp_utc": "2026-12-19T03:30:16+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -61,9 +61,9 @@
     "NASDAQ Composite": {
       "symbol": "^IXIC",
       "price": 24888.18,
-      "previous_close": 24420.176,
-      "change": 468.0040000000008,
-      "change_pct": 1.9164644841216578,
+      "previous_close": 24420.2,
+      "change": 467.97999999999956,
+      "change_pct": 1.9163643213405277,
       "currency": "USD",
       "timestamp_utc": "2026-12-18T22:15:59+00:00"
     },
