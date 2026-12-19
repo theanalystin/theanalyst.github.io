@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-19T06:22:06.550799+00:00",
-  "updated_ist": "2026-12-19T11:52:06.550799+05:30",
+  "updated_utc": "2026-12-19T13:18:38.287789+00:00",
+  "updated_ist": "2026-12-19T18:48:38.287789+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -16,9 +16,9 @@
     "SENSEX": {
       "symbol": "^BSESN",
       "price": 83654.4,
-      "previous_close": 83537.3,
-      "change": 117.09999999999127,
-      "change_pct": 0.14017690301217692,
+      "previous_close": 83586.5,
+      "change": 67.89999999999418,
+      "change_pct": 0.08123321349738795,
       "currency": "INR",
       "timestamp_utc": "2026-12-18T10:12:21+00:00"
     },
