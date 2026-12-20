@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-20T13:27:56.625163+00:00",
-  "updated_ist": "2026-12-20T18:57:56.625163+05:30",
+  "updated_utc": "2026-12-20T18:31:02.004412+00:00",
+  "updated_ist": "2026-12-21T00:01:02.004412+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -42,12 +42,12 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.31,
+      "price": 92.295,
       "previous_close": 92.283,
-      "change": 0.027000000000001023,
-      "change_pct": 0.029257826468581456,
+      "change": 0.012000000000000455,
+      "change_pct": 0.013003478430480647,
       "currency": "INR",
-      "timestamp_utc": "2026-12-20T03:30:05+00:00"
+      "timestamp_utc": "2026-12-20T16:22:23+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
