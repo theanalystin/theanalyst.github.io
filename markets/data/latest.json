@@ -1,107 +1,107 @@
 {
-  "updated_utc": "2026-12-22T09:01:43.192806+00:00",
-  "updated_ist": "2026-12-22T14:31:43.192806+05:30",
+  "updated_utc": "2026-12-22T16:53:20.116843+00:00",
+  "updated_ist": "2026-12-22T22:23:20.116843+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
     "NIFTY 50": {
       "symbol": "^NSEI",
-      "price": 25404.65,
-      "previous_close": 25562.55,
-      "change": -157.89999999999782,
-      "change_pct": -0.6177005032752907,
+      "price": 25465.2,
+      "previous_close": 25728.6,
+      "change": -263.3999999999978,
+      "change_pct": -1.023763438352642,
       "currency": "INR",
-      "timestamp_utc": "2026-12-22T09:01:42+00:00"
+      "timestamp_utc": "2026-12-22T10:11:11+00:00"
     },
     "SENSEX": {
       "symbol": "^BSESN",
-      "price": 82547.81,
-      "previous_close": 83277.82,
-      "change": -730.0100000000093,
-      "change_pct": -0.8765959531601684,
+      "price": 82756.25,
+      "previous_close": 83654.4,
+      "change": -898.1499999999942,
+      "change_pct": -1.073643466452445,
       "currency": "INR",
-      "timestamp_utc": "2026-12-22T08:46:42+00:00"
+      "timestamp_utc": "2026-12-22T10:12:27+00:00"
     },
     "BANK NIFTY": {
       "symbol": "^NSEBANK",
-      "price": 62600.25,
-      "previous_close": 62906.95,
-      "change": -306.6999999999971,
-      "change_pct": -0.48754549378088924,
+      "price": 62739.0,
+      "previous_close": 63909.6,
+      "change": -1170.5999999999985,
+      "change_pct": -1.831649705208605,
       "currency": "INR",
-      "timestamp_utc": "2026-12-22T09:01:42+00:00"
+      "timestamp_utc": "2026-12-22T10:11:11+00:00"
     },
     "INDIA VIX": {
       "symbol": "^INDIAVIX",
-      "price": 13.443,
-      "previous_close": 13.615,
-      "change": -0.1720000000000006,
-      "change_pct": -1.26331252295263,
+      "price": 13.377,
+      "previous_close": 13.39,
+      "change": -0.0129999999999999,
+      "change_pct": -0.09708737864077595,
       "currency": "INR",
-      "timestamp_utc": "2026-12-22T09:01:42+00:00"
+      "timestamp_utc": "2026-12-22T10:20:25+00:00"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.7225,
+      "price": 92.78,
       "previous_close": 92.36,
-      "change": 0.36249999999999716,
-      "change_pct": 0.3924859246426994,
+      "change": 0.4200000000000017,
+      "change_pct": 0.4547423126894778,
       "currency": "INR",
-      "timestamp_utc": "2026-12-22T09:01:41+00:00"
+      "timestamp_utc": "2026-12-22T14:49:51+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7349.16,
-      "previous_close": 7301.33,
-      "change": 47.82999999999993,
-      "change_pct": 0.6550861281437755,
+      "price": 7303.52,
+      "previous_close": 7349.16,
+      "change": -45.63999999999942,
+      "change_pct": -0.621023355050093,
       "currency": "USD",
-      "timestamp_utc": "2026-12-21T21:43:54+00:00"
+      "timestamp_utc": "2026-12-22T16:53:20+00:00"
     },
     "NASDAQ Composite": {
       "symbol": "^IXIC",
-      "price": 25017.283,
-      "previous_close": 24888.18,
-      "change": 129.10299999999916,
-      "change_pct": 0.5187321853184892,
+      "price": 24676.543,
+      "previous_close": 25017.283,
+      "change": -340.73999999999796,
+      "change_pct": -1.3620184094331826,
       "currency": "USD",
-      "timestamp_utc": "2026-12-21T22:15:59+00:00"
+      "timestamp_utc": "2026-12-22T16:53:17+00:00"
     },
     "DOW JONES": {
       "symbol": "^DJI",
-      "price": 49799.83,
-      "previous_close": 49574.63,
-      "change": 225.20000000000437,
-      "change_pct": 0.45426461074949903,
+      "price": 49725.98,
+      "previous_close": 49799.83,
+      "change": -73.84999999999854,
+      "change_pct": -0.14829367891416204,
       "currency": "USD",
-      "timestamp_utc": "2026-12-21T21:43:59+00:00"
+      "timestamp_utc": "2026-12-22T16:53:19+00:00"
     },
     "US VIX": {
       "symbol": "^VIX",
-      "price": 17.64,
-      "previous_close": 17.0,
-      "change": 0.6400000000000006,
-      "change_pct": 3.7647058823529442,
+      "price": 17.71,
+      "previous_close": 17.39,
+      "change": 0.3200000000000003,
+      "change_pct": 1.8401380103507776,
       "currency": "USD",
-      "timestamp_utc": "2026-12-22T08:46:31+00:00"
+      "timestamp_utc": "2026-12-22T16:38:16+00:00"
     },
     "US 10Y yield": {
       "symbol": "^TNX",
-      "price": 5.01,
-      "previous_close": 4.979,
-      "change": 0.030999999999999694,
-      "change_pct": 0.6226149829282928,
+      "price": 5.02,
+      "previous_close": 5.0099998,
+      "change": 0.01000019999999946,
+      "change_pct": 0.1996047983874063,
       "currency": "USD",
-      "timestamp_utc": "2026-12-21T19:59:52+00:00"
+      "timestamp_utc": "2026-12-22T16:38:14+00:00"
     },
     "Dollar index": {
       "symbol": "DX-Y.NYB",
-      "price": 106.111,
+      "price": 106.151,
       "previous_close": 106.156,
-      "change": -0.045000000000001705,
-      "change_pct": -0.04239044425185736,
+      "change": -0.005000000000009663,
+      "change_pct": -0.004710049361326409,
       "currency": "USD",
-      "timestamp_utc": "2026-12-22T08:51:42+00:00"
+      "timestamp_utc": "2026-12-22T16:43:19+00:00"
     }
   },
   "errors": [],
