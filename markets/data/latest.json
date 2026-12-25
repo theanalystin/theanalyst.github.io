@@ -1,33 +1,33 @@
 {
-  "updated_utc": "2026-12-24T23:30:48.825296+00:00",
-  "updated_ist": "2026-12-25T05:00:48.825296+05:30",
+  "updated_utc": "2026-12-25T06:15:35.901204+00:00",
+  "updated_ist": "2026-12-25T11:45:35.901204+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
     "NIFTY 50": {
       "symbol": "^NSEI",
       "price": 25280.4,
-      "previous_close": 25562.6,
-      "change": -282.1999999999971,
-      "change_pct": -1.1039565615391123,
+      "previous_close": 25526.0,
+      "change": -245.59999999999854,
+      "change_pct": -0.9621562328606069,
       "currency": "INR",
       "timestamp_utc": "2026-12-24T10:11:08+00:00"
     },
     "SENSEX": {
       "symbol": "^BSESN",
       "price": 82141.19,
-      "previous_close": 83277.8,
-      "change": -1136.6100000000006,
-      "change_pct": -1.3648415303958563,
+      "previous_close": 82965.33,
+      "change": -824.1399999999994,
+      "change_pct": -0.9933546940631701,
       "currency": "INR",
       "timestamp_utc": "2026-12-24T10:12:25+00:00"
     },
     "BANK NIFTY": {
       "symbol": "^NSEBANK",
       "price": 62977.1,
-      "previous_close": 62906.9,
-      "change": 70.19999999999709,
-      "change_pct": 0.11159348179610995,
+      "previous_close": 62990.5,
+      "change": -13.400000000001455,
+      "change_pct": -0.021273049110582476,
       "currency": "INR",
       "timestamp_utc": "2026-12-24T10:11:08+00:00"
     },
@@ -42,12 +42,12 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.827,
-      "previous_close": 92.835,
-      "change": -0.007999999999995566,
-      "change_pct": -0.00861743954327093,
+      "price": 92.93,
+      "previous_close": 92.827,
+      "change": 0.10300000000000864,
+      "change_pct": 0.1109590959526955,
       "currency": "INR",
-      "timestamp_utc": "2026-12-24T16:34:10+00:00"
+      "timestamp_utc": "2026-12-25T03:30:19+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -70,9 +70,9 @@
     "DOW JONES": {
       "symbol": "^DJI",
       "price": 50539.15,
-      "previous_close": 50106.46,
-      "change": 432.6900000000023,
-      "change_pct": 0.863541347762349,
+      "previous_close": 50106.5,
+      "change": 432.65000000000146,
+      "change_pct": 0.8634608284354355,
       "currency": "USD",
       "timestamp_utc": "2026-12-24T18:50:51+00:00"
     },
@@ -97,9 +97,9 @@
     "Dollar index": {
       "symbol": "DX-Y.NYB",
       "price": 106.064,
-      "previous_close": 106.365,
-      "change": -0.30100000000000193,
-      "change_pct": -0.2829878249424171,
+      "previous_close": 106.064,
+      "change": 0.0,
+      "change_pct": 0.0,
       "currency": "USD",
       "timestamp_utc": "2026-12-24T23:04:34+00:00"
     }
