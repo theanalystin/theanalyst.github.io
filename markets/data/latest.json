@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-25T14:03:01.438997+00:00",
-  "updated_ist": "2026-12-25T19:33:01.438997+05:30",
+  "updated_utc": "2026-12-25T19:54:54.513553+00:00",
+  "updated_ist": "2026-12-26T01:24:54.513553+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
