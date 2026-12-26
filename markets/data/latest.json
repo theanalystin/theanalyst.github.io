@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-26T00:08:42.851039+00:00",
-  "updated_ist": "2026-12-26T05:38:42.851039+05:30",
+  "updated_utc": "2026-12-26T06:03:29.933234+00:00",
+  "updated_ist": "2026-12-26T11:33:29.933234+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -16,9 +16,9 @@
     "SENSEX": {
       "symbol": "^BSESN",
       "price": 82141.19,
-      "previous_close": 82965.3,
-      "change": -824.1100000000006,
-      "change_pct": -0.9933188935615258,
+      "previous_close": 82965.33,
+      "change": -824.1399999999994,
+      "change_pct": -0.9933546940631701,
       "currency": "INR",
       "timestamp_utc": "2026-12-24T10:12:25+00:00"
     },
@@ -34,9 +34,9 @@
     "INDIA VIX": {
       "symbol": "^INDIAVIX",
       "price": 12.655,
-      "previous_close": 13.38,
-      "change": -0.7250000000000014,
-      "change_pct": -5.418535127055317,
+      "previous_close": 13.0725,
+      "change": -0.4175000000000004,
+      "change_pct": -3.1937272901128355,
       "currency": "INR",
       "timestamp_utc": "2026-12-24T10:19:05+00:00"
     },
@@ -47,7 +47,7 @@
       "change": 0.10300000000000864,
       "change_pct": 0.1109590959526955,
       "currency": "INR",
-      "timestamp_utc": "2026-12-25T03:30:19+00:00"
+      "timestamp_utc": "2026-12-26T03:30:17+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
