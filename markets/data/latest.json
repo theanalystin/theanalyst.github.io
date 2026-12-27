@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-27T10:25:26.037432+00:00",
-  "updated_ist": "2026-12-27T15:55:26.037432+05:30",
+  "updated_utc": "2026-12-27T17:24:48.939575+00:00",
+  "updated_ist": "2026-12-27T22:54:48.939575+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -61,9 +61,9 @@
     "NASDAQ Composite": {
       "symbol": "^IXIC",
       "price": 25187.15,
-      "previous_close": 25028.963,
-      "change": 158.18700000000172,
-      "change_pct": 0.6320157970587983,
+      "previous_close": 25029.0,
+      "change": 158.15000000000146,
+      "change_pct": 0.6318670342402871,
       "currency": "USD",
       "timestamp_utc": "2026-12-24T19:15:59+00:00"
     },
