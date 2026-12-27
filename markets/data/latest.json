@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-27T02:38:11.405604+00:00",
-  "updated_ist": "2026-12-27T08:08:11.405604+05:30",
+  "updated_utc": "2026-12-27T10:25:26.037432+00:00",
+  "updated_ist": "2026-12-27T15:55:26.037432+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -47,7 +47,7 @@
       "change": 0.10300000000000864,
       "change_pct": 0.1109590959526955,
       "currency": "INR",
-      "timestamp_utc": "2026-12-26T03:30:05+00:00"
+      "timestamp_utc": "2026-12-27T03:30:05+00:00"
     },
     "S&P 500": {
       "symbol": "^GSPC",
