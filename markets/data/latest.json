@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-30T22:50:21.338119+00:00",
-  "updated_ist": "2026-12-31T04:20:21.338119+05:30",
+  "updated_utc": "2026-12-30T23:41:40.891280+00:00",
+  "updated_ist": "2026-12-31T05:11:40.891280+05:30",
   "provider": "Yahoo Finance chart endpoint",
   "source_url": "https://finance.yahoo.com/",
   "quotes": {
@@ -96,12 +96,12 @@
     },
     "Dollar index": {
       "symbol": "DX-Y.NYB",
-      "price": 106.954,
+      "price": 106.981,
       "previous_close": 106.806,
-      "change": 0.14799999999999613,
-      "change_pct": 0.13856899425125568,
+      "change": 0.17499999999999716,
+      "change_pct": 0.1638484729322296,
       "currency": "USD",
-      "timestamp_utc": "2026-12-30T22:40:19+00:00"
+      "timestamp_utc": "2026-12-30T23:04:56+00:00"
     }
   },
   "errors": [],
